@@ -16,7 +16,7 @@ export default function Footer() {
                     <div>
                         <img src={assets.logo} alt="logo" className="h-8" />
                         <p className="max-w-[410px] mt-6 text-sm leading-relaxed">
-                            We are a digital agency focused on strategy, design and development—helping brands build meaningful digital experiences and grow sustainably.
+                            Create viral UGC ads in seconds with AI-powered image and video generation.
                         </p>
                     </div>
 
@@ -47,9 +47,9 @@ export default function Footer() {
 
                 <p className="py-4 text-center text-sm text-gray-400">
                     © {new Date().getFullYear()} {' '}
-                    <a href="https://prebuiltui.com/tailwind-templates?ref=pixel-forge">
-                        PrebuiltUI
-                    </a>
+                   
+                        Monika Kshirsagar
+                    
                     . All rights reserved.
                 </p>
             </div>
